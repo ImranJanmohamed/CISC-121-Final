@@ -1,9 +1,3 @@
-
-
-https://github.com/user-attachments/assets/e2b9e7ea-9e82-4be8-aa0e-9a2f79f87c63
-
-
-
 ## Breakout Physics Simulator
 
 # contributor: Imran Janmohamed
