@@ -45,6 +45,7 @@ This video demonstrates that while the game is paused, you can move 1 frame at a
 
 <img width="1846" height="1080" alt="Screenshot 2026-12-15 204533" src="https://github.com/user-attachments/assets/83cb00ae-a042-40a3-af28-11ece8c32681" />
 
+These 2 images show the debug overlay. While the debug overlay is on, you can see the hitbox of the ball, the speed of the ball, and the last hit block. The green square is the hitbox of the ball, the yellow rectangle is the last hit block, and the red arrow is the velocity of the ball and the direction it is heading in. As you can see in both screenshots, when the speed is 6, it is a smaller arrow than when the speed is 14.
 
 
 README:
