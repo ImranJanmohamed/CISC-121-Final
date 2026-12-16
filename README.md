@@ -16,20 +16,27 @@ https://github.com/user-attachments/assets/a90f6908-6f07-4b9a-874c-171a944b12ac
 
   <img width="1856" height="1100" alt="Screenshot 2026-12-15 200753" src="https://github.com/user-attachments/assets/9343e013-c44b-49cb-bb42-be37a3234810" />
 
-
+You can pause the game mid-game so even if the ball is moving, it will stop mid-air and stay in place until the game is resumed.
 
 - Feature-2
 
   <img width="1852" height="1090" alt="Screenshot 2026-12-15 200742" src="https://github.com/user-attachments/assets/5c4762fc-dda2-414b-81f3-e36d4922ce45" />
 
+When you win the game, a win screen pops up with an image that says you win.
+
 - Feature-3
 
   <img width="1852" height="1094" alt="Screenshot 2026-12-15 201143" src="https://github.com/user-attachments/assets/80d2a751-c278-459a-9497-2f6ffe758402" />
+
+When you lose the game, a loss screen pops up with an image that says you lost and are a failure.
+
 
 - Feature-4
 
 https://github.com/user-attachments/assets/607fa67f-adaa-4bf3-8ccc-a9b31c9d07e0
 
+
+This video demonstrates that while the game is paused, you can move 1 frame at a time while still being able to move the paddle. This is mostly used for testing and finding bugs but can also be used in gameplay to go slower and get to the ball on time while the game is paused.
 
 
 README:
