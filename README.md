@@ -205,10 +205,10 @@ It is a lot easier to check the collision between a rectangle and a square compa
 
 ## 5: How to run this application:
 
-Step 1: Install Python 3. Tkinter comes with Python, so there is nothing else to install. (On some Linux systems, you may need sudo apt install python3-tk.) 
-Step 2: Download or clone this repository. 
-Step 3: Open a terminal in the project folder.
-Step 4: Run python breakout.py (use python3 if python doesn't work).
+- Install Python 3. Tkinter comes with Python, so there is nothing else to install. (On some Linux systems, you may need sudo apt install python3-tk.)
+- Download or clone this repository.
+- Open a terminal in the project folder.
+- Run python breakout.py (use python3 if python doesn't work).
 
 
 
