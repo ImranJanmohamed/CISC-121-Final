@@ -39,6 +39,14 @@ https://github.com/user-attachments/assets/607fa67f-adaa-4bf3-8ccc-a9b31c9d07e0
 This video demonstrates that while the game is paused, you can move 1 frame at a time while still being able to move the paddle. This is mostly used for testing and finding bugs but can also be used in gameplay to go slower and get to the ball on time while the game is paused.
 
 
+- Feature-5
+
+<img width="1842" height="1088" alt="Screenshot 2026-12-15 204518" src="https://github.com/user-attachments/assets/b652197a-73da-4869-b6d7-23eaa42aff70" />
+
+<img width="1846" height="1080" alt="Screenshot 2026-12-15 204533" src="https://github.com/user-attachments/assets/83cb00ae-a042-40a3-af28-11ece8c32681" />
+
+
+
 README:
 
 ## Breakout Physics Simulator:
