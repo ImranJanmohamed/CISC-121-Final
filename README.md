@@ -299,7 +299,7 @@ I built this project with Claude. Claude wrote the code, and I directed it: I ca
 
 
 
-Chat 1: building the game: https://claude.ai/chat/da9d462f-7671-4bd2-a180-aef93023bfc6
+Chat 1: building the game: [https://claude.ai/chat/da9d462f-7671-4bd2-a180-aef93023bfc6](https://claude.ai/share/e424d75b-483a-47e8-a165-22d90073ba6d)
 
-Chat 2: fixing collisions: https://claude.ai/chat/70035cdd-7c1c-3a28-8c8f-d10bbed8bfcb
+Chat 2: fixing collisions: [https://claude.ai/chat/70035cdd-7c1c-3a28-8c8f-d10bbed8bfcb](https://claude.ai/share/0320dcc0-4f2e-44fd-9e29-f062c7f37133)
 
