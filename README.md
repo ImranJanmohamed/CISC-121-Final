@@ -5,7 +5,6 @@
 ## Test the application
 [Breakout Physics Simulator](https://github.com/ImranJanmohamed/CISC-121-Final/blob/main/app.py)
 
-https://github.com/ImranJanmohamed/CISC-121-Final/blob/main/app.py
 
 ## Click to watch the Demo video:
 
