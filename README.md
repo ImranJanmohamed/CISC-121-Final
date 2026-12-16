@@ -1,6 +1,6 @@
 ## Breakout Physics Simulator
 
-# contributor: Imran Janmohamed
+# Contributor: Imran Janmohamed
 
 # Test the application
 [Breakout Physics Simulator](https://github.com/turna1/CISC121_W26)
