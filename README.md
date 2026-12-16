@@ -297,16 +297,12 @@ More accurate circle collisions (the hitbox is a square, so corners are approxim
 
 
 
-## AI decliration: 
+
+# Acknowledgments
+
 I built this project with Claude. Claude wrote the code, and I directed it: I came up with the Breakout idea, chose the interactive features (sliders, buttons, debug overlay, and hit effects), tested the game, chose Tkinter and set up the Canvas, and reported the brick-bounce bug and some other small bugs, which I then fixed with help from AI. I then studied the code to understand how it works, and I wrote the lessons learned, opportunities, wins, and the written part myself.
 
 https://claude.ai/chat/da9d462f-7671-4bd2-a180-aef93023bfc6
+
 https://claude.ai/chat/70035cdd-7c1c-3a28-8c8f-d10bbed8bfcb
 
-
-
-
-
-
-
-#Acknowldegments
