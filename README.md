@@ -3,7 +3,7 @@
 ## Contributor: Imran Janmohamed
 
 ## Test the application
-[Breakout Physics Simulator](https://github.com/turna1/CISC121_W26)
+[Breakout Physics Simulator]([https://github.com/turna1/CISC121_W26](https://github.com/ImranJanmohamed/CISC-121-Final/blob/main/app.py))
 
 ## Click to watch the Demo video:
 
