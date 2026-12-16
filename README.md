@@ -9,6 +9,11 @@
 
 https://github.com/user-attachments/assets/a90f6908-6f07-4b9a-874c-171a944b12ac
 
+IMPORTANT INFORMATION / RESOURCES TO DOWNLOAD
+Download these images for the win and loss screens
+<img width="340" height="282" alt="lose" src="https://github.com/user-attachments/assets/8ee03d3f-690f-42b9-b21d-c28d22900aef" />
+<img width="340" height="227" alt="win" src="https://github.com/user-attachments/assets/0306f0e0-387f-409e-af63-d51207e06b03" />
+
 
 # Features
 
