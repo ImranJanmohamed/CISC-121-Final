@@ -1,11 +1,11 @@
-## Breakout Physics Simulator
+# Breakout Physics Simulator
 
-# Contributor: Imran Janmohamed
+## Contributor: Imran Janmohamed
 
-# Test the application
+## Test the application
 [Breakout Physics Simulator](https://github.com/turna1/CISC121_W26)
 
-# Click to watch the Demo video:
+## Click to watch the Demo video:
 
 https://github.com/user-attachments/assets/a90f6908-6f07-4b9a-874c-171a944b12ac
 
@@ -48,16 +48,16 @@ This video demonstrates that while the game is paused, you can move 1 frame at a
 These 2 images show the debug overlay. While the debug overlay is on, you can see the hitbox of the ball, the speed of the ball, and the last hit block. The green square is the hitbox of the ball, the yellow rectangle is the last hit block, and the red arrow is the velocity of the ball and the direction it is heading in. As you can see in both screenshots, when the speed is 6, it is a smaller arrow than when the speed is 14.
 
 
-README:
+# README:
 
-## Breakout Physics Simulator:
+# Breakout Physics Simulator:
 It’s a game inspired by the old game “Breakout”, built in Python with Tkinter
 The purpose is to make physics visible and easy to see: how velocity, bounce angles, and collisions work, shown using a debug overlay, a collision log, and a step-one-frame mode while paused
 The player is also able to change the ball speed and paddle width while playing to make the game easier or more difficult
 
 
 
-## 1: Basics of Project:
+# 1: Basics of Project:
 
 Window: 700 x 520-pixel play area with a control panel on the right of the play area
 Bricks: 6 rows x 10 columns = 60 bricks. The top two rows (20 bricks) need two hits to break, while the other 40 need one.
@@ -69,61 +69,61 @@ Game states: ready (ball sitting on the paddle), playing, won, lost. Most of the
 Speed: the loop runs every 16 ms, which is about 60 frames per second.
 
 
-## 2: Controls and Interface:
+# 2: Controls and Interface:
 
-# Launch Ball (SPACE or Button):
+## Launch Ball (SPACE or Button):
 
 Shoots the ball up from the paddle it starts on.
 This only works in the ready state. The ball leaves at 20 degrees away from straight up from the paddle. The speed is split into sideways and up/down using sin and cos. In the code, vy is negative because y increases going down the screen in Tkinter, so moving up means a negative vy in Tkinter
 In the ready state, you can set the paddle anywhere along the bottom of the play area, and the ball follows the center of the paddle so you can line up your shot. If the player loses a life, the ball returns to the paddle and re-enters the ready state so you can line up your shot once again
 
-# Pause / Resume (P or Button):
+## Pause / Resume (P or Button):
 
 Freezes the ball in place and draws on screen “PAUSED (N = step)” (N = step will be explained later)
 While the game is paused, the loop skips the “update()” so the ball stays in place
 The button also switches between Pause and Resume.
 
 
-# Step One Frame (N or Button):
+## Step One Frame (N or Button):
 
 Advances the game exactly 1 frame while the game is paused. ONLY works while the game is paused and will not work/run until the game is paused by clicking P or the Button
 Pressing it sets step_requested = True, and on the next loop, the physics only runs once, and the flag is turned back off so it does not keep moving until the Button or N is pressed
 It is used for debugging. It lets me see collisions in slow motion, which helps me fix and clean up collisions in the game while keeping the debug overlay on. This actually helped me see that there was something wrong with the collisions and find a suitable fix for the problem (Explained later)
 
 
-# Restart (R or Button):
+## Restart (R or Button):
 
 Starts a new game
 reset() rebuilds the bricks, resets the score and the lives, and clears the particles and returns the ball onto the paddle, placing the paddle back in the center of the canvas where the paddle was originally
 The sliders are saved separately and re-applied after reset() so they are not lost when you click restart
 
-# Ball Speed Slider:
+## Ball Speed Slider:
 
 Changes how fast the ball moves even while already in the air
 Tkinter's built-in Scale widget calls set_speed() every time you move it. The value arrives as a string, so it is first converted using float(). The current speed is measured with math.hypot(vx, vy) (length of a vector or hypotenuse of a right triangle), then vx and vy are rescaled to the new speed.
 The ball keeps the same direction
 
-# Paddle Width Slider:
+## Paddle Width Slider:
 
 Makes the paddle larger or smaller
 It updates paddle_w, then re-checks the paddle position using set_paddle_x() so it can't stick out of the screen when it grows
 It changes the difficulty of the game. While the larger paddle is being used, it allows for a faster ball to be used, and while the paddle is smaller, it adds more difficulty because there is less space for the ball to hit the paddle.
 
 
-# Paddle Controls (Mouse or Arrow Keys):
+## Paddle Controls (Mouse or Arrow Keys):
 
 Moves the paddle
 The mouse only moves the paddle in the x direction because I do not want the paddle to be moved vertically.
 With the arrow keys, the program keeps a set of keys currently held down and moves the paddle 9 pixels every frame while a key is held down.
 Tracking held keys, a single key press doesn't repeat smoothly, so I track which keys are held down and move the paddle every frame. The paddle is clamped (kept within the window edges) using max and min
 
-# Side Panel: Stats and Collision Log:
+## Side Panel: Stats and Collision Log:
 
 Shows score, lives, bricks left, and the latest collision message
 Every frame, draw() copies the current values into Tkinter labels.
 The log is there to explain the physics in plain words (for example, "Paddle hit at +0.45: bounce angle +27 deg"). It only keeps the latest message, so it doesn’t store the history of the collisions.
 
-# Chart Of All Controls:
+## Chart Of All Controls:
 
 | Control | Key | What it does |
 |---|---|---|
@@ -139,7 +139,7 @@ The log is there to explain the physics in plain words (for example, "Paddle hit
 
 
 
-## 3: Visual Features:
+# 3: Visual Features:
 Debug Overlay (D or The Checkbox): 
 
 Draws the hidden parts of the physics on top of the game.
@@ -153,7 +153,7 @@ Yellow Rectangle: The last brick that was hit or destroyed. The data for this be
 
 
 
-# Hit Effects (E or Checkbox):
+## Hit Effects (E or Checkbox):
 
 A hit brick flashes bright yellow for 6 frames and 8 small particles burst out in the brick's color
 Each brick has a flash counter that counts down each frame, and draw() uses the flash color while it’s above 0
@@ -162,7 +162,7 @@ The starting speeds are random (using random.uniform), so each burst looks diffe
 The effect is purely visual and does not affect the physics in any way. They freeze when paused and move one frame at a time when you use the step function.
 You can also control if you see these effects with a checkbox or by clicking E
 
-# Two-hit bricks:
+## Two-hit bricks:
 
 ONLY the top 2 rows are utilizing this feature. The top 2 rows are white and require 2 hits to be destroyed
 Each brick in those 2 rows has a hits counter that is lowered by 1 each time it is hit. It is removed when the counter hits 0 (Starts at count 2)
@@ -170,40 +170,40 @@ It shows the brick color as white while hits is 2, then shows the normal color w
 
 
 
-## 4: The Physics:
+# 4: The Physics:
 
-# Velocity and Movement:
+## Velocity and Movement:
 
 The ball has both vertical and horizontal movement (x += vx and y +=vy)
 Vy is negative because up is backwards in Tkinter
 
-# Speed and Direction:
+## Speed and Direction:
 
 Speed is the length of the velocity arrow: math.hypot(vx, vy). Direction is the angle of that arrow
 The speed slider changes only the length of the arrow. Paddle bounces use an angle plus the speed to make a new velocity
 
-# Paddle Bounce Angle:
+## Paddle Bounce Angle:
 
 The program calculates where the ball hit the paddle as a number from -1 to +1 (From the left edge of the paddle to the right edge), then multiplies by 60 degrees
 It then sets vx = speed * sin(angle) and vy = -speed * cos(angle).
 With this in mind, it allows the player to aim the ball to different sides to hit all the targets (blocks). The ball keeps the same speed after every paddle bounce. The paddle only registers the hit from the ball when the ball is moving downwards so the ball will not get caught in the paddle
 
-# Walls and Ceiling:
+## Walls and Ceiling:
 
 The ball is moved back into the screen, and the direction is set with abs()
 Hitting the bottom of the screen (missing the ball) costs 1 life and resets the ball to the ready state (or triggers loss at 0 lives).
 
-# Brick Collisions:
+## Brick Collisions:
 
 When the ball overlaps with a brick, the code measures how far the ball is within the brick and chooses the one that is the smallest to tell me which side the ball came through
 The left and the right of the brick change the vx, and the top and bottom change the vy
 
 
-# The Hitbox Of The Ball:
+## The Hitbox Of The Ball:
 
 It is a lot easier to check the collision between a rectangle and a square compared to a rectangle and a circle. A circle would need a lot more math and effort to make the collisions work.
 
-## 5: How to run this application:
+# 5: How to run this application:
 
 - Install Python 3. Tkinter comes with Python, so there is nothing else to install. (On some Linux systems, you may need sudo apt install python3-tk.)
 - Download or clone this repository.
@@ -214,9 +214,9 @@ It is a lot easier to check the collision between a rectangle and a square compa
 
 
 
-## 6: Learnings:
+# 6: Learnings:
 
-# Bug: Ball going back up after hitting a brick:
+## Bug: Ball going back up after hitting a brick:
 
 Sometimes when the ball hit a brick from below, it would go up instead of going back down like it was supposed to
 My first code did vy = -vy when the ball hit a brick from the top or bottom, which flips the direction of the ball. The ball moves about 6 pixels per frame, but a brick is only a few pixels thick, so the ball would often still be touching the brick on the next frame and get flipped twice, going back up instead
@@ -225,19 +225,19 @@ I was able to fix this with the help of AI with 2 parts: I set the direction on 
 What I learnt: a collision isn't one moment; it can last a few frames.
 
 
-# Sliders and buttons:
+## Sliders and buttons:
 
 Tkinter has a built-in Scale widget. You give it a range and a command, and it calls that function every time the slider moves. 
 The slider sends its value as a string, so I had to convert it with float().
 .set() sets the starting position of the slider.
 Tkinter also has a built-in Button. I made buttons for Launch, Pause/Resume, Restart, and Step.
 
-# Ball speed and physics:
+## Ball speed and physics:
 
 Speed is the length of the velocity, math.hypot(vx, vy). To change speed without changing direction, I scale vx and vy by the new speed divided by the old one.
 The paddle uses sin and cos to turn an angle into vx and vy.
 
-# Game loop:
+## Game loop:
 
 The game runs about 60 frames per second using root.after(16, ...). Each frame it checks the keys, updates the physics, and redraws.
 Keeping the physics (game.update()) separate from the drawing (draw) made pause and step easy.
@@ -267,14 +267,14 @@ This has been a new experience for me, and the only things I knew coming into th
 
 
 
-## Wins:
+# Wins:
 
 I built a full working game with a control panel, sliders, buttons, and visual effects.
 I found and fixed the brick bounce bug using the debug tools I built into the game.
 I switched from Pygame to Tkinter and got it running smoothly.
 I learned Python for the first time and made something I'm proud of using some past knowledge from both Computer Science courses in the past (High School) and Physics (Up until Grade 12)
 
-## Future Improvements:
+# Future Improvements:
 
 Show a scrolling history of collisions instead of only the latest one
 Power-ups (bigger paddle, multi-ball)
