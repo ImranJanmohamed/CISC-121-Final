@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/8c5d31ab-7a3b-43f0-b741-efc5f675e67a
 # Features
 
 - Feature-1
-  <img width="1000" height="600" alt="interface" src="[https://github.com/user-attachments/assets/b02cbfa6-a2a2-472a-ab8a-7034dbcafff9](https://github.com/user-attachments/assets/a90f6908-6f07-4b9a-874c-171a944b12ac)" />
+  <img width="1000" height="600" alt="interface" src="https://github.com/user-attachments/assets/a90f6908-6f07-4b9a-874c-171a944b12ac" />
 
 -Feature-2
 briefly explain the feature
