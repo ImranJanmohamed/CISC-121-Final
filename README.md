@@ -128,32 +128,14 @@ The log is there to explain the physics in plain words (for example, "Paddle hit
 | Control | Key | What it does |
 |---|---|---|
 | Launch Ball | SPACE or Button | Shoots the ball from the paddle |
-Pause / Resume
-P or Button
-Freezes or unfreezes the game
-Step One Frame
-N or Button
-Advances one frame while paused
-Restart
-R or Button
-Starts a new game
-Move Paddle
-Mouse or Left / Right Arrows
-Moves the paddle sideways
-Debug Overlay
-D or Checkbox
-Shows hitbox, velocity, and last brick hit
-Hit Effect
-E or Checkbox
-Turns the flash and particles on or off
-Ball Speed
-Slider
-Changes the speed
-Paddle Width
-Slider
-Changes the paddle width
-
-
+| Pause / Resume | P or Button | Freezes or unfreezes the game |
+| Step One Frame | N or Button | Advances one frame while paused |
+| Restart | R or Button | Starts a new game |
+| Move Paddle | Mouse or Left / Right Arrows | Moves the paddle sideways |
+| Debug Overlay | D or Checkbox | Shows hitbox, velocity, and last brick hit |
+| Hit Effect | E or Checkbox | Turns the flash and particles on or off |
+| Ball Speed | Slider | Changes the speed |
+| Paddle Width | Slider | Changes the paddle width |
 
 
 
@@ -266,45 +248,20 @@ This has been a new experience for me, and the only things I knew coming into th
 
 # Test Cases:
 
-Test
-How
-Expected result
-Launch
-Press SPACE or the Launch button
-Ball leaves the paddle, slightly to the right
-Brick bounce (bug)
-Hit a two-hit brick from below, several times
-Ball bounces back down every time
-Two-hit bricks
-Hit a white brick once, then again
-White first, then its normal color, then it breaks
-Paddle angle
-Hit the ball with the paddle's left edge, middle, and right edge
-Angle changes with where it lands
-Speed slider
-Move it while the ball is moving
-Ball speeds up or slows down without changing direction
-Paddle slider
-Make the paddle very wide and very small
-Paddle changes size and stays inside the window
-Pause and step
-Press P, then N several times
-Ball moves one frame per press, and N does nothing when not paused
-Debug overlay
-Press D
-Green square, red arrow and yellow outline appear and disappear
-Hit effects
-Press E, then hit a brick
-Flash and particles appear only when it's on
-Lives
-Let the ball fall three times
-Lives go down to 0 and GAME OVER shows
-Win
-Clear all the bricks
-YOU WIN shows, and the score is 800 for a perfect clear
-Restart
-Press R
-Bricks, score, and lives reset; slider settings stay
+| Test | How | Expected result |
+|---|---|---|
+| Launch | Press SPACE or the Launch button | Ball leaves the paddle, slightly to the right |
+| Brick bounce (bug) | Hit a two-hit brick from below, several times | Ball bounces back down every time |
+| Two-hit bricks | Hit a white brick once, then again | White first, then its normal color, then it breaks |
+| Paddle angle | Hit the ball with the paddle's left edge, middle, and right edge | Angle changes with where it lands |
+| Speed slider | Move it while the ball is moving | Ball speeds up or slows down without changing direction |
+| Paddle slider | Make the paddle very wide and very small | Paddle changes size and stays inside the window
+| Pause and step | Press P, then N several times | Ball moves one frame per press, and N does nothing when not paused |
+| Debug overlay | Press D | Green square, red arrow and yellow outline appear and disappear |
+| Hit effects | Press E, then hit a brick | Flash and particles appear only when it's on |
+| Lives | Let the ball fall three times | Lives go down to 0 and GAME OVER shows |
+| Win | Clear all the bricks | YOU WIN shows, and the score is 800 for a perfect clear |
+| Restart | Press R | Bricks, score, and lives reset; slider settings stay |
 
 
 
